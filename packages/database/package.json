@@ -11,8 +11,8 @@
     ],
     "dependencies": {
         "dotenv": "^16.0.3",
-        "mongodb": "^4.11.0",
-        "mysql2": "^2.3.3",
+        "mongodb": "^4.17.0",
+        "mysql2": "^3.23.1",
         "pg": "^8.11.2"
     },
     "exports": {
